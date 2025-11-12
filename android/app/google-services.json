@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "85360510395",
+    "project_id": "crudoperbloc",
+    "storage_bucket": "crudoperbloc.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:85360510395:android:c12ef48f2aaca27deaf09e",
+        "android_client_info": {
+          "package_name": "com.example.bloc_crud"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBsWzqcKimfOdj9p5ILEE6av2_b0AFj6Hk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
